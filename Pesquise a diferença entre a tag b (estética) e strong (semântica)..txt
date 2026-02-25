@@ -1,0 +1,3 @@
+<b> somente visual, não indica importância
+
+<strong> aparece em negrito, ajuda no macanismo de buscas e indica conteudo importante
